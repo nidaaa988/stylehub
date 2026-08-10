@@ -41,3 +41,6 @@ function submitContactForm(event) {
 
     document.querySelector("form").reset();
 }
+
+// Additional functionality
+console.log("StyleHub website loaded successfully!");
