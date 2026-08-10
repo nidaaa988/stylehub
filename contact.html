@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | STYLEHUB</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+
+        <div class="logo">STYLEHUB</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="categories.html">Categories</a>
+            <a href="offers.html">Offers</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+
+    </header>
+
+
+    <!-- Contact Section -->
+    <section class="featured">
+
+        <h2>Get In Touch</h2>
+
+        <p class="section-text">
+            Have a question? We'd love to hear from you.
+        </p>
+
+
+        <div class="card">
+
+            <h3>Contact Information</h3>
+
+            <br>
+
+            <p>📧 Email: stylehub@example.com</p>
+
+            <p>📞 Phone: +92 300 1234567</p>
+
+            <p>📍 Location: Lahore, Pakistan</p>
+
+        </div>
+
+
+        <!-- Contact Form -->
+        <div class="card" style="margin-top: 30px;">
+
+            <h3>Send Us a Message</h3>
+
+            <br>
+
+            <form onsubmit="submitContactForm(event)">
+
+                <label>Name</label>
+
+                <input
+                    type="text"
+                    id="contactName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+
+                <label>Email</label>
+
+                <input
+                    type="email"
+                    id="contactEmail"
+                    placeholder="Enter your email"
+                    required
+                >
+
+
+                <label>Message</label>
+
+                <textarea
+                    id="contactMessage"
+                    placeholder="Write your message..."
+                    required
+                ></textarea>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>STYLEHUB</h2>
+
+        <p>Fashion that tells your story.</p>
+
+        <p>© 2026 STYLEHUB. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

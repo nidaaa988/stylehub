@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>STYLEHUB | Fashion Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <div class="logo">STYLEHUB</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="categories.html">Categories</a>
+            <a href="offers.html">Offers</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <p class="small-title">NEW COLLECTION 2026</p>
+
+            <h1>
+                STYLE<br>
+                YOUR<br>
+                <span>STORY.</span>
+            </h1>
+
+            <p>
+                Discover the latest fashion trends,
+                timeless styles and pieces made for you.
+            </p>
+
+            <a href="shop.html" class="btn">
+                SHOP NOW
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            👗
+        </div>
+
+    </section>
+
+
+    <!-- Featured Section -->
+    <section class="featured">
+
+        <h2>Featured Collection</h2>
+
+        <p class="section-text">
+            Explore our latest fashion picks.
+        </p>
+
+        <div class="products">
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    👗
+                </div>
+
+                <h3>Elegant Dress</h3>
+
+                <p>Rs. 4,500</p>
+
+                <button onclick="addToCart('Elegant Dress', 4500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    👟
+                </div>
+
+                <h3>Classic Sneakers</h3>
+
+                <p>Rs. 6,000</p>
+
+                <button onclick="addToCart('Classic Sneakers', 6000)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <div class="product-card">
+
+                <div class="product-image">
+                    👜
+                </div>
+
+                <h3>Luxury Handbag</h3>
+
+                <p>Rs. 5,500</p>
+
+                <button onclick="addToCart('Luxury Handbag', 5500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>STYLEHUB</h2>
+
+        <p>
+            Fashion that tells your story.
+        </p>
+
+        <p>
+            © 2026 STYLEHUB. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

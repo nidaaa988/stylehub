@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shop | STYLEHUB</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+
+        <div class="logo">STYLEHUB</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="categories.html">Categories</a>
+            <a href="offers.html">Offers</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="cart">
+            🛒 Cart: <span id="cart-count">0</span>
+        </div>
+
+    </header>
+
+
+    <!-- Shop Section -->
+    <section class="featured">
+
+        <h2>Shop Our Collection</h2>
+
+        <p class="section-text">
+            Find your perfect style from our latest collection.
+        </p>
+
+
+        <!-- Search -->
+        <input
+            type="text"
+            id="searchBox"
+            placeholder="🔍 Search for products..."
+            onkeyup="searchProducts()"
+            style="width: 80%; max-width: 500px; padding: 15px; margin-bottom: 40px; border: 1px solid #ccc;"
+        >
+
+
+        <div class="products" id="productList">
+
+
+            <!-- Product 1 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    👗
+                </div>
+
+                <h3>Summer Dress</h3>
+
+                <p>Rs. 4,500</p>
+
+                <button onclick="addToCart('Summer Dress', 4500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    👚
+                </div>
+
+                <h3>Casual Top</h3>
+
+                <p>Rs. 2,500</p>
+
+                <button onclick="addToCart('Casual Top', 2500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    👖
+                </div>
+
+                <h3>Classic Jeans</h3>
+
+                <p>Rs. 3,500</p>
+
+                <button onclick="addToCart('Classic Jeans', 3500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    👜
+                </div>
+
+                <h3>Leather Handbag</h3>
+
+                <p>Rs. 5,500</p>
+
+                <button onclick="addToCart('Leather Handbag', 5500)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 5 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    👟
+                </div>
+
+                <h3>White Sneakers</h3>
+
+                <p>Rs. 6,000</p>
+
+                <button onclick="addToCart('White Sneakers', 6000)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    🕶️
+                </div>
+
+                <h3>Classic Sunglasses</h3>
+
+                <p>Rs. 2,000</p>
+
+                <button onclick="addToCart('Classic Sunglasses', 2000)">
+                    Add to Cart
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <h2>STYLEHUB</h2>
+
+        <p>Fashion that tells your story.</p>
+
+        <p>© 2026 STYLEHUB. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
